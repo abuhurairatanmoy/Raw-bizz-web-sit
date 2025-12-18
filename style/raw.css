@@ -1,0 +1,98 @@
+.first{
+    background-color: rgb(20, 17, 17);
+    height: 60px;
+    width: 100%;
+    
+    margin-bottom: 1px;
+   
+  
+     padding-bottom: 20px;
+     position: fixed;
+     /* transform: translate(-50%, -50%);
+  z-index: 2; */
+
+ 
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(224, 218, 218, 0.2);
+    
+
+   
+    
+}
+#name{
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(243, 246, 248);
+    /* margin: 10px; */
+    border: 10px 10px solid rgb(97, 49, 164);
+   font-weight: bolder;
+   font-style: italic;
+    text-align: center;
+     padding-top: 20px;
+   
+
+}
+.bizz{
+    color: rgb(57, 57, 140);
+}
+.second{
+    height: 500px;
+    background-image: url("cover.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.header{
+    height: 600px;
+    background-image: url(cover.jpg);
+    background-repeat: no-repeat;
+ background-position: center;
+    background-size: cover;
+    
+}
+*{
+    margin: 0px;
+}
+
+.menu{
+  display: flex;
+  gap: 50px;
+  padding-left: 20px;
+  text-shadow: 20px;
+  /* padding-bottom: 30px; */
+}
+
+.menu a{
+  text-decoration: slateblue;
+  color: rgb(235, 231, 231);
+
+}
+.menu a:hover{
+  border-bottom: 3px solid rgb(70, 37, 216);
+}
+
+.third{
+    background-image: url(third.jpg);
+     height: 500px;
+     width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-position: left;
+    
+}
+
+.fourth{
+    background-image: url(fourth.jpg);
+     height: 500px;
+     width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-position: right;
+    
+}
+
+
+
